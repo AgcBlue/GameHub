@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1727945754 source:c:\programare\finalproject\chess.cpp
+	<iostream>
+	<windows.h>
+	<string.h>
+
+1616694618 source:c:\programare\finalproject\sir.cpp
+	<iostream>
+	<fstream>
+
+1616558434 source:c:\programare\finalproject\lupta.cpp
+	"lupta.h"
+	<iostream>
+
+1616558488 c:\programare\finalproject\lupta.h
+
+1716033757 source:c:\programare\finalproject\main.cpp
+	<iostream>
+	"Sir.h"
+	"HTW.h"
+	"Chess.h"
+	"Mastermind.h"
+
+1616558889 c:\programare\finalproject\mastermind.h
+
+1616557743 c:\programare\finalproject\chess.h
+
+1616558444 c:\programare\finalproject\htw.h
+
+1616767206 c:\programare\finalproject\sir.h
+
+1616558324 source:c:\programare\finalproject\htw.cpp
+	<iostream>
+	<time.h>
+	<stdlib.h>
+	<conio.h>
+	<fstream>
+	"lupta.h"
+
+1716034813 source:c:\programare\finalproject\mastermind.cpp
+	<iostream>
+	<time.h>
+	<stdlib.h>
+	<math.h>
+
